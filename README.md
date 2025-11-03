@@ -1,4 +1,4 @@
-# 7zdec
+# 7zdec Tool
 
 **7zdec** is a simple Python program for analyzing 7zip-format compressed files.  
 It presents the internal structure of the archive in an intuitive way.  
