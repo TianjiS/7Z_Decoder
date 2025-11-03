@@ -38,8 +38,6 @@ The character tables for these styles are defined in DEC_CHARS.
 
 If your terminal supports colored text, you can modify the dec() function — uncomment the last line and adjust the ESC sequences — to display decimal numbers in color.
 
-An example of parsing output is shown below.
-
 # 7zdec
 
 7zdec 是一个简单的对7zip格式压缩文件进行分析的 Python 程序，以直观的方式展现压缩文件内部结构。
@@ -71,6 +69,7 @@ An example of parsing output is shown below.
 
 ## 一个加密压缩文件的解析输出示例
 
+```
 ```
 python 7zdec.py -p 12345678 7zformat.7z 
          𝟐𝟐𝟏𝟎    7zformat.7z [00000000:000008A1]
@@ -141,7 +140,3 @@ python 7zdec.py -p 12345678 7zformat.7z
 00000000:𝟐𝟎𝟒𝟖       └─ decode[7zAES] [00000000:000007FF]                    | 00 1B 9E 80 04 65 96 5E 6B 5C 77 CD 9D CA 67...
 00000000:𝟕𝟓𝟗𝟑          └─ decode[LZMA] [00000000:00001DA8]                  | 37 7A 20 46 6F 72 6D 61 74 20 64 65 73 63 72...
 00000000:𝟕𝟓𝟗𝟑             └─ 7zFormat.txt                                   | 37 7A 20 46 6F 72 6D 61 74 20 64 65 73 63 72...
-```
-
-
-
